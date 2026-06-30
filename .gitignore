@@ -1,0 +1,29 @@
+.DS_Store
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets and runtime state
+.env
+.env.*
+!.env.example
+huiyi_v5_mvp/.env
+huiyi_v5_mvp/huiyi_v5.db
+huiyi_v5_mvp/*.db
+huiyi_v5_mvp/*.log
+huiyi_v5_mvp/data/
+huiyi_v5_mvp/.huiyi_shell_profile/
+huiyi_v5_mvp/pkcs11.txt
+
+# Generated desktop bundles and local deliverables
+*.app/
+outputs/
+data/
+
+# Office / audit artifacts generated during manual QA
+*.pptx
+*.docx
+*.xlsx
+*.zip
